@@ -1,0 +1,17 @@
+Web Development Basics
+Web development is building websites and web applications. It's essential because it creates everything we use and see online.
+
+HTML Knowledge
+HTML stands for HyperText Markup Language. It's used to structure the content and layout of a webpage.
+
+Understanding CSS
+CSS stands for Cascading Style Sheets. It controls the visual style and design of HTML elements.
+
+Introduction to JavaScript
+JavaScript is a programming language for websites. It makes webpages interactive and dynamic.
+
+React & Node.js Awareness
+React is a library for building user interfaces. Node.js lets you run JavaScript to create server-side applications.
+
+Bonus Question
+I want to learn web development to build my own websites and applications. These skills will allow me to create interactive, full-stack projects from scratch.
