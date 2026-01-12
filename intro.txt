@@ -1,17 +1,75 @@
-Web Development Basics
-Web development is building websites and web applications. It's essential because it creates everything we use and see online.
+Slide 1: How Does the Web Work?
+My Research: Keywords: "client-server architecture web", "HTTP protocol explained", "DNS simple explanation"
 
-HTML Knowledge
-HTML stands for HyperText Markup Language. It's used to structure the content and layout of a webpage.
+What I Understood:
 
-Understanding CSS
-CSS stands for Cascading Style Sheets. It controls the visual style and design of HTML elements.
+The web operates on a client-server model: my browser (client) requests, a server responds
 
-Introduction to JavaScript
-JavaScript is a programming language for websites. It makes webpages interactive and dynamic.
+Web addresses (URLs) are translated into IP addresses through DNS
 
-React & Node.js Awareness
-React is a library for building user interfaces. Node.js lets you run JavaScript to create server-side applications.
+The HTTP/HTTPS protocol manages communication between client and server
 
-Bonus Question
-I want to learn web development to build my own websites and applications. These skills will allow me to create interactive, full-stack projects from scratch.
+Web pages consist of files (HTML, CSS, JS) that the browser assembles
+
+Question I Still Have: How exactly does request routing work across different servers?
+
+Slide 2: Web Developer Technical Skills
+My Research: Keywords: "web developer skills 2024", "frontend vs backend", "tech stack beginner"
+
+What I Understood:
+
+Frontend (what users see): HTML/CSS/JavaScript + frameworks (React, Vue, Angular)
+
+Backend (hidden logic): Languages (Python, JavaScript/Node.js, PHP) + databases
+
+Essential Tools: Git, command line, code editor (VS Code)
+
+Methodologies: Responsive design, SEO, accessibility
+
+Surprising Discovery: Growing importance of soft skills (communication, problem-solving)
+
+Slide 3: Learning Paths & Career Journey
+My Research: Keywords: "self-taught web developer path", "bootcamp vs degree", "junior developer portfolio"
+
+What I Understood:
+
+Multiple paths available: formal education, coding bootcamps, self-learning
+
+Portfolio often matters more than degrees for many employers
+
+Continuous learning is mandatory (technologies evolve constantly)
+
+First experiences: open source contributions, personal projects, internships
+
+Question I Still Have: What's the realistic average time to become job-ready?
+
+Slide 4: Why I Chose Web Development
+Personal Reflection After Research:
+
+Technical Creativity: Building practical solutions with my own hands
+
+Accessibility: Field where self-learning is recognized and valued
+
+Dynamic Environment: Constantly evolving domain requiring continuous learning
+
+Real Impact: Solving concrete problems for real users
+
+Versatility: Opportunities across all industry sectors
+
+What Particularly Appeals to Me: The "digital craftsmanship" aspect - creating from lines of code
+
+Slide 5: My Learning Strategy
+Research Synthesis:
+
+Learn How to Research: Form precise questions, cross-reference sources
+
+Practice Systematically: Code daily, even if briefly
+
+Understand Concepts before memorizing syntax
+
+Join Communities (forums, groups) for knowledge exchange
+
+Build Progressively a portfolio of concrete projects
+
+My First Goal: Master core fundamentals (HTML/CSS/JS) before specializing
+
